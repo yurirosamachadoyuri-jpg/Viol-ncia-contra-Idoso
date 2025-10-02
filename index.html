@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conscientização da Violência contra a Pessoa Idosa</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+      background-color: #fff;
+    }
+
+    h1, h2, h3 {
+      color: #5a2a83;
+    }
+
+    .info-box {
+      background: #eee;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background-color: #5a2a83;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #45206c;
+    }
+
+    .video-container {
+      margin-top: 40px;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 100%;
+      height: 315px;
+      margin-bottom: 30px;
+      border: none;
+    }
+
+    .quiz-button {
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .quiz-button button {
+      padding: 15px 30px;
+      font-size: 18px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 24px;
+      }
+
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Dia Mundial da Conscientização da Violência contra a Pessoa Idosa</h1>
+    <p>
+      Celebrado em <strong>15 de junho</strong>, este dia busca alertar a sociedade sobre a importância de combater
+      todas as formas de violência contra pessoas idosas, promovendo o respeito, dignidade e os seus direitos.
+    </p>
+
+    <div class="info-box" id="infoBox">
+      <p>
+        O Dia Mundial da Conscientização da Violência contra a Pessoa Idosa foi instituído pela <strong>ONU</strong> e pela <strong>Rede Internacional de Prevenção à Violência contra a Pessoa Idosa</strong>. A data reforça a necessidade de garantir os direitos e o bem-estar da população idosa.
+      </p>
+    </div>
+    <button onclick="nextInfo()">Próxima Informação</button>
+
+    <div class="video-container">
+      <h2>📺 Vídeos Educativos</h2>
+
+      <h3>Vídeo 1: Violência contra a Pessoa Idosa</h3>
+      <iframe src="https://www.youtube.com/embed/dve2Si54LdI" title="Violência contra a Pessoa Idosa" allowfullscreen></iframe>
+
+      <h3>Vídeo 2: Campanha de Conscientização</h3>
+      <iframe src="https://www.youtube.com/embed/6XwXHF8TJeI" title="Campanha de Conscientização" allowfullscreen></iframe>
+
+      <h3>Vídeo 3: Junho Violeta 💜 | Assim você me vê?</h3>
+      <iframe src="https://www.youtube.com/embed/fTkDUm1HBIk" title="Junho Violeta - Assim você me vê?" allowfullscreen></iframe>
+    </div>
+
+
+  <script>
+    const infos = [
+      "O objetivo é <strong>chamar atenção</strong> para os abusos e maus-tratos contra os idosos, promovendo a conscientização da sociedade sobre o respeito e a dignidade que todos merecem.",
+      "👊 Tipos de violência: física, psicológica, financeira, negligência e institucional. Muitas vezes ocorrem silenciosamente dentro do ambiente familiar.",
+      "A maioria dos casos acontece <strong>dentro de casa</strong>, praticados por familiares, o que torna a denúncia ainda mais difícil e urgente.",
+      "📞 Denuncie pelo <strong>Disque 100</strong>. Atendimento anônimo e gratuito.",
+      "<em>Respeitar o idoso é respeitar o próprio futuro.</em>"
+    ];
+
+    let index = 0;
+    function nextInfo() {
+      const box = document.getElementById("infoBox");
+      index++;
+      if (index < infos.length) {
+        box.innerHTML = `<p>${infos[index]}</p>`;
+      } else {
+        box.innerHTML = "<p><strong>Você viu todas as informações. Obrigado por se conscientizar!</strong></p>";
+        document.querySelector("button").style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>
